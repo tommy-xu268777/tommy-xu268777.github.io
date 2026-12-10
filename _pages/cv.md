@@ -34,7 +34,7 @@ AI security; security of LLM agents and multi-agent systems; reliable reasoning 
 ## Teaching
 
 - **Teaching Assistant**, Knowledge Discovery and Data Mining (KDD), Worcester Polytechnic Institute, Fall 2026.
-- **Teaching Assistant**, Responsible Artificial Intelligence, Worcester Polytechnic Institute, Fall 2024.
+- **Teaching Assistant**, Responsible Artificial Intelligence, Worcester Polytechnic Institute, Fall 2025.
 
 ## Academic Service
 
