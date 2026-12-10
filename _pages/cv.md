@@ -33,8 +33,9 @@ AI security; security of LLM agents and multi-agent systems; reliable reasoning 
 
 ## Teaching
 
+- **Teaching Assistant**, Knowledge Discovery and Data Mining (KDD), Worcester Polytechnic Institute, Fall 2026.
 - **Teaching Assistant**, Responsible Artificial Intelligence, Worcester Polytechnic Institute, Fall 2024.
 
 ## Academic Service
 
-- Reviewer: IEEE Transactions on Mobile Computing (2026); SVCC (2026); IEEE IPCCC (2024–2025); SECRYPT (2025); ACM CCS Poster Track (2024).
+- Reviewer: ICLR (2027); IEEE Transactions on Mobile Computing (2026); SVCC (2026); IEEE IPCCC (2024–2025); SECRYPT (2025); ACM CCS Poster Track (2024).
