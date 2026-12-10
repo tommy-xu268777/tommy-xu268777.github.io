@@ -7,17 +7,17 @@
       {% endif %}
     </div>
     <div class="paper-list__details">
-      <h3 class="paper-list__title" id="paper-{{ paper.id }}"><span aria-hidden="true">📄</span> {{ paper.title | escape }}</h3>
-      <p class="paper-list__authors"><span aria-hidden="true">✍️</span> {{ paper.authors }}</p>
+      <h3 class="paper-list__title" id="paper-{{ paper.id }}">{{ paper.title | escape }}</h3>
+      <p class="paper-list__authors">{{ paper.authors }}</p>
       <p class="paper-list__links">
+        <span class="paper-list__venue">{{ paper.venue | escape }}</span>
         {% if paper.paper_url contains '://' %}
-        <a href="{{ paper.paper_url }}">[Paper]</a>
+        <a href="{{ paper.paper_url }}">Paper</a>
         {% else %}
-        <a href="{{ paper.paper_url | relative_url }}">[Paper]</a>
+        <a href="{{ paper.paper_url | relative_url }}">Paper</a>
         {% endif %}
-        {% if paper.demo_url %}<a href="{{ paper.demo_url }}">[Demo]</a>{% endif %}
+        {% if paper.demo_url %}<a href="{{ paper.demo_url }}">Demo</a>{% endif %}
       </p>
-      <p class="paper-list__venue"><em>[{{ paper.venue | escape }}]</em></p>
       {% if include.show_details and paper.details %}
       <p class="paper-list__metadata">{{ paper.details | escape }}</p>
       {% endif %}

@@ -157,12 +157,14 @@
   }
 
   img {
+    display: block;
     max-width: 175px;
-    border-radius: 50%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 6px;
 
     @include breakpoint($large) {
-      padding: 5px;
-      border: 1px solid var(--global-border-color);
+      border-radius: 12px;
     }
   }
 }

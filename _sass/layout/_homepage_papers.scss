@@ -1,14 +1,22 @@
 /* Shared publication rows: original figure beside the paper details. */
 .page__content .paper-list {
-  margin: 1.5em 0 2em;
+  margin: 1.25em 0 1.5em;
+  border: 1px solid var(--soft-line-color);
+  border-radius: 12px;
+  overflow: hidden;
 }
 
 .page__content .paper-list__item {
   display: grid;
-  grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 190px) minmax(0, 1fr);
   align-items: center;
   gap: 1.5em;
-  margin: 0 0 2em;
+  margin: 0;
+  padding: 1.1em 1.25em;
+
+  & + .paper-list__item {
+    border-top: 1px solid var(--soft-line-color);
+  }
 }
 
 .paper-list__thumbnail {
@@ -21,8 +29,10 @@
     display: block;
     width: 100%;
     height: auto;
-    max-height: 180px;
+    max-height: 150px;
     object-fit: contain;
+    border-radius: 4px;
+    background: #fff;
   }
 }
 
@@ -33,38 +43,64 @@
 
 .page__content .paper-list__title {
   margin: 0 0 0.15em;
-  font-size: 1.0625em;
-  font-weight: normal;
+  font-family: $global-font-family;
+  font-size: 1em;
+  font-weight: 600;
   line-height: 1.5;
+}
+
+.page__content .paper-list__title {
+  color: var(--heading-color);
 }
 
 .page__content .paper-list__authors,
 .page__content .paper-list__links,
-.page__content .paper-list__venue,
 .page__content .paper-list__metadata {
   margin: 0;
+  font-size: 0.9em;
   line-height: 1.5;
 }
 
+.page__content .paper-list__authors,
+.page__content .paper-list__metadata {
+  color: var(--muted-text-color);
+}
+
 .page__content .paper-list__links {
-  margin-top: 0.15em;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4em 0.5em;
+  margin-top: 0.4em;
 
   a {
-    display: inline-block;
-    margin-right: 0.5em;
+    padding: 0.1em 0.75em;
+    border: 1px solid var(--soft-line-color);
+    border-radius: 999px;
+    font-size: 0.9em;
+    font-weight: 500;
     text-decoration: none;
 
-    &:hover {
-      text-decoration: underline;
+    &:hover,
+    &:focus {
+      border-color: var(--global-link-color);
     }
   }
+}
+
+.paper-list__venue {
+  margin-right: 0.25em;
+  font-weight: 600;
+}
+
+.page__content .paper-list__metadata {
+  margin-top: 0.3em;
 }
 
 @media (max-width: 600px) {
   .page__content .paper-list__item {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.85em;
-    margin-bottom: 2.25em;
   }
 
   .paper-list__thumbnail {

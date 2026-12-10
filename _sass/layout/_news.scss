@@ -1,0 +1,58 @@
+/* News rows: date, colored tag, text. */
+.page__content .news-list {
+  margin: 0 0 1.25em;
+}
+
+.page__content .news-list__item {
+  display: grid;
+  grid-template-columns: 105px 92px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 1em;
+  padding: 0.65em 0;
+  border-bottom: 1px solid var(--soft-line-color);
+}
+
+.news-list__date {
+  font-size: 0.875em;
+  font-weight: 600;
+  color: var(--global-link-color);
+  white-space: nowrap;
+}
+
+.news-list__tag {
+  padding: 0.15em 0;
+  border-radius: 999px;
+  font-size: 0.75em;
+  font-weight: 600;
+  text-align: center;
+}
+
+.news-list__tag--paper {
+  background: #e3f0f9;
+  color: #174866;
+}
+
+.news-list__tag--talk {
+  background: #fdeedd;
+  color: #8a4208;
+}
+
+.news-list__tag--internship {
+  background: #e2f4e8;
+  color: #1c5e37;
+}
+
+.page__content .news-list__text p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .page__content .news-list__item {
+    grid-template-columns: auto 92px 1fr;
+    gap: 0.35em 0.75em;
+  }
+
+  .news-list__text {
+    grid-column: 1 / -1;
+  }
+}

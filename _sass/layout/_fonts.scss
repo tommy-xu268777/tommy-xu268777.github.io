@@ -1,0 +1,28 @@
+/* Inter (SIL Open Font License), self-hosted so it also loads where Google Fonts is blocked. */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/inter-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/inter-latin-italic.woff2") format("woff2");
+}
+
+/* Reading text: slightly looser lines; serif headings: slightly tighter letters. */
+.page__content p,
+.page__content li {
+  line-height: 1.65;
+}
+
+.page__title,
+.page__content h2 {
+  color: var(--heading-color);
+  letter-spacing: -0.015em;
+}

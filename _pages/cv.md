@@ -5,28 +5,25 @@ permalink: /cv/
 author_profile: true
 ---
 
-**Haowen Xu** · [hxu4@wpi.edu](mailto:hxu4@wpi.edu) · Worcester, MA, USA · [Google Scholar](https://scholar.google.com/citations?user=q2IPL-QAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0008-6420-5562)
+**Haowen Xu** · [hxu4@wpi.edu](mailto:hxu4@wpi.edu) · Athens, GA, USA · [Google Scholar](https://scholar.google.com/citations?user=q2IPL-QAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0008-6420-5562)
 
 ## Research Interests
 
-AI Security; Reasoning; LLM agent safety; multi-agent systems; reliable reasoning in large language models; reasoning in tool-using agents.
+AI security; security of LLM agents and multi-agent systems; reliable reasoning in LLMs and tool-using agents.
 
 ## Education
 
-- **M.S. in Computer Science**, Worcester Polytechnic Institute, Worcester, MA, USA · 2024 – Dec 2026 (expected).
-- **B.Eng. in Communication Engineering**, Nanjing University, Nanjing, China · 2020 – 2024.
+{% include education-list.html %}
 
 ## Experience
 
-**AI Security Research Intern**, ByteDance Security · Jun – Aug 2026
-
-Investigated behavior-level security for LLM agents, focusing on how tool-use patterns, execution context, and policy constraints can jointly characterize malicious or unintended behavior. Designed and empirically evaluated lightweight detection and prefiltering methods to improve threat coverage, robustness, and false-positive control in production-scale agent systems.
+{% include experience-list.html %}
 
 ## Papers
 
-1. Lei Ma, Suhani Chaudhary, Ethan Shanbaum, Athanasios Tassiadamis, Peter M. VanNostrand, Dennis M. Hofmann, **Haowen Xu**, and Elke Rundensteiner. “Detect, Localize, and Explain: Interactive Hierarchical Log Anomaly Analytics with LLM Augmentation.” **IEEE ICDM 2026 (Demo)**. [PDF](https://arxiv.org/pdf/2605.09222) · [Demo](https://leima0324.github.io/KRONE_Demo_official/)
+1. **Haowen Xu**, Xue Tan, Lei Ma, Zhihao Zhang, Chao Wang, Qingze Wang, Ping Chen, Jun Dai, and Xiaoyan Sun. “When Agents Go Rogue: Activation-Based Detection of Malicious Behaviors in Multi-Agent Systems.” **ICML 2026**.
 
-2. **Haowen Xu**, Xue Tan, Lei Ma, Zhihao Zhang, Chao Wang, Qingze Wang, Ping Chen, Jun Dai, and Xiaoyan Sun. “When Agents Go Rogue: Activation-Based Detection of Malicious Behaviors in Multi-Agent Systems.” **ICML 2026**.
+2. Lei Ma, Suhani Chaudhary, Ethan Shanbaum, Athanasios Tassiadamis, Peter M. VanNostrand, Dennis M. Hofmann, **Haowen Xu**, and Elke Rundensteiner. “Detect, Localize, and Explain: Interactive Hierarchical Log Anomaly Analytics with LLM Augmentation.” **IEEE ICDM 2026 (Demo)**. [PDF](https://arxiv.org/pdf/2605.09222) · [Demo](https://leima0324.github.io/KRONE_Demo_official/)
 
 3. **Haowen Xu**, Tianya Zhao, Xuyu Wang, et al. “EMPalm: Exfiltrating Palm Biometric Data via Electromagnetic Side-Channels.” **ACM SenSys 2026**.
 

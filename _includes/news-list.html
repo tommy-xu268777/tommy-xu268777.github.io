@@ -1,0 +1,11 @@
+<div class="news-list" role="list">
+  {% for item in site.data.news %}
+  {% assign news_text = item.text %}
+  {% if include.home and item.text_home %}{% assign news_text = item.text_home %}{% endif %}
+  <div class="news-list__item" role="listitem">
+    <span class="news-list__date">{{ item.date }}</span>
+    <span class="news-list__tag news-list__tag--{{ item.tag }}">{{ item.tag | capitalize }}</span>
+    <div class="news-list__text">{{ news_text | markdownify }}</div>
+  </div>
+  {% endfor %}
+</div>
