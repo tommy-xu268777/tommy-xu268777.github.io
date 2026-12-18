@@ -1,6 +1,11 @@
 # Shared by the homepage and the News page. Newest first.
 # tag: paper, talk, or internship (sets the label and its color).
 # text_home: optional shorter wording for the homepage.
+- date: "Dec 2026"
+  tag: paper
+  text: "Our paper *MAADBench: The Refreshable Paradigm for Anomaly Detection in Multi-Agent Systems* was accepted at **ICLR 2027**. [PDF](https://arxiv.org/pdf/2609.36556) · [Code](https://github.com/LeiMa0324/MAADBench) · [Dataset](https://huggingface.co/datasets/hww123/MAADBench-full)"
+  text_home: "Our paper *MAADBench* was accepted at **ICLR 2027**."
+
 - date: "Oct 2026"
   tag: paper
   text: "Our paper *Detect, Localize, and Explain: Interactive Hierarchical Log Anomaly Analytics with LLM Augmentation* was accepted at **IEEE ICDM 2026 (Demo Track)**. [PDF](https://arxiv.org/pdf/2605.09222) · [Demo](https://leima0324.github.io/KRONE_Demo_official/)"

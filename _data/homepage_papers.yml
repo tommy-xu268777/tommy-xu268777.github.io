@@ -1,6 +1,19 @@
 # Shared by the homepage and the Papers page.
 # Replace a thumbnail by updating image and image_alt below.
 # Set image to an empty string to leave the image column blank.
+- id: maadbench
+  title: "MAADBench: The Refreshable Paradigm for Anomaly Detection in Multi-Agent Systems"
+  authors: "Lei Ma, Dennis Hofmann, <strong>Haowen Xu</strong>, Joshua DeOliveira, Peter VanNostrand, Lei Cao, and Elke Rundensteiner"
+  venue: "ICLR 2027 (Accepted)"
+  paper_url: "https://arxiv.org/pdf/2609.36556"
+  code_url: "https://github.com/LeiMa0324/MAADBench"
+  data_url: "https://huggingface.co/datasets/hww123/MAADBench-full"
+  image: "/images/papers/maadbench.png"
+  image_alt: "MAADBench overview of multi-agent anomaly detection benchmarking and challenges in task leakage, trace expiration, and labeling fidelity"
+  image_width: 1490
+  image_height: 400
+  image_source: "https://arxiv.org/html/2609.36556v1/figures/position.png, Figure 1"
+
 - id: krone
   title: "Detect, Localize, and Explain: Interactive Hierarchical Log Anomaly Analytics with LLM Augmentation"
   authors: "Lei Ma, Suhani Chaudhary, Ethan Shanbaum, Athanasios Tassiadamis, Peter M. VanNostrand, Dennis M. Hofmann, <strong>Haowen Xu</strong>, and Elke Rundensteiner"

@@ -16,6 +16,8 @@
         {% else %}
         <a href="{{ paper.paper_url | relative_url }}">Paper</a>
         {% endif %}
+        {% if paper.code_url %}<a href="{{ paper.code_url }}">Code</a>{% endif %}
+        {% if paper.data_url %}<a href="{{ paper.data_url }}">Dataset</a>{% endif %}
         {% if paper.demo_url %}<a href="{{ paper.demo_url }}">Demo</a>{% endif %}
       </p>
       {% if include.show_details and paper.details %}

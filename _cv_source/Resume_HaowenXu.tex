@@ -1,0 +1,172 @@
+%-------------------------
+% Industry resume, based on Jake's Resume (Jake Gutierrez, sb2nov/resume), MIT License
+% Compile: tectonic -X compile Resume_HaowenXu.tex   (or pdflatex)
+%-------------------------
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks,pdftitle={Haowen Xu - Resume},pdfauthor={Haowen Xu}]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.15in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% section formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+
+%-------------------------
+% custom commands
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Haowen Xu} \\ \vspace{3pt}
+    \small \href{mailto:hxu4@wpi.edu}{\underline{hxu4@wpi.edu}} $|$
+    \href{https://tommy-xu268777.github.io}{\underline{tommy-xu268777.github.io}} $|$
+    \href{https://scholar.google.com/citations?user=q2IPL-QAAAAJ&hl=en}{\underline{Google Scholar}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Georgia}{Athens, GA}
+      {Ph.D. in Computer Science}{Starting Jan. 2027}
+    \resumeSubheading
+      {Worcester Polytechnic Institute}{Worcester, MA}
+      {M.S. in Computer Science}{Sep. 2024 -- Dec. 2026}
+    \resumeSubheading
+      {Nanjing University}{Nanjing, China}
+      {B.Eng. in Communication Engineering}{Sep. 2020 -- Jul. 2024}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Research Intern, AI Security}{Jun. 2026 -- Aug. 2026}
+      {ByteDance Security}{San Jose, CA}
+      \resumeItemListStart
+        \resumeItem{Built a behavior-level detector for LLM agents that combines tool-use patterns, execution context, and policy constraints to flag malicious and unintended actions.}
+        \resumeItem{Designed and evaluated a lightweight prefiltering stage for production-scale agent systems, improving threat coverage and robustness while keeping false positives under control.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------RESEARCH PROJECTS-----------
+\section{Research Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Malicious-Agent Detection in Multi-Agent Systems} $|$ \emph{PyTorch}}{\textit{ICML 2026, 1st author}}
+          \resumeItemListStart
+            \resumeItem{Detects and localizes compromised agents from LLM internal activations and interaction dynamics, without assuming prior knowledge of the attack strategy.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{KRONE: Log Anomaly Analytics with LLM Augmentation}}{\textit{IEEE ICDM 2026, Demo}}
+          \resumeItemListStart
+            \resumeItem{Pairs pattern matching with selective LLM reasoning; LLM calls on only 1.1--3.3\% of data, up to \textbf{43.7$\times$} lower resource use, F1 from 82.76\% to 92.83\%.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Security Modeling and Benchmarking for LLM Multi-Agent Systems}}{\textit{Ongoing, with PNNL}}
+          \resumeItemListStart
+            \resumeItem{Modeling how threats enter and spread via agents, tools, and inter-agent messages; attack scenarios and metrics.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{DRIFT: Runtime Fuzzing for MCP Servers} $|$ \emph{Python, eBPF}}{\textit{NDSS 2027, under review}}
+          \resumeItemListStart
+            \resumeItem{Fuzzes MCP tools at the JSON-RPC boundary and attributes their side effects with eBPF-based tracing.}
+            \resumeItem{Found \textbf{62} previously unknown issues in real-world MCP servers, \textbf{16} with assigned CVE IDs.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{SABER: Provenance-Based Server Intrusion Detection}}{\textit{NDSS 2027, under review}}
+          \resumeItemListStart
+            \resumeItem{Self-supervised intrusion detection on request-level provenance subgraphs instead of system-wide graphs; up to \textbf{331\%} precision gain over prior provenance-based IDS.}
+            \resumeItem{Surfaced a previously unknown vulnerability in a production deployment.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------PUBLICATIONS-----------
+\newlength{\pubvenuew}\setlength{\pubvenuew}{86pt}
+\newlength{\pubavail}
+\newsavebox{\pubbox}
+% \pub{venue}{title}: one line per paper; the title is scaled down slightly only if it would overflow
+\newcommand{\pub}[2]{\item \makebox[\pubvenuew][l]{\textbf{#1}}%
+  \setlength{\pubavail}{\dimexpr\linewidth-\pubvenuew-2pt\relax}%
+  \sbox{\pubbox}{#2}%
+  \ifdim\wd\pubbox>\pubavail \resizebox{\pubavail}{!}{\usebox{\pubbox}}\else\usebox{\pubbox}\fi\ignorespaces}
+\newcommand{\first}{\,$^\star$}
+\section{Publications {\normalsize\upshape\textit{($\star$ first author)}}}
+  \begin{itemize}[leftmargin=0.15in, label={}, itemsep=-1pt]
+    \small{
+    \pub{ICLR'27}{MAADBench: The Refreshable Paradigm for Anomaly Detection in Multi-Agent Systems (accepted)}
+    \pub{ICML'26}{When Agents Go Rogue: Activation-Based Detection of Malicious Behaviors in Multi-Agent Systems\first}
+    \pub{ICDM'26}{Detect, Localize, and Explain: Interactive Hierarchical Log Anomaly Analytics with LLM Augmentation}
+    \pub{SenSys'26}{EMPalm: Exfiltrating Palm Biometric Data via Electromagnetic Side-Channels\first}
+    \pub{ICICS'25}{MagWatch: Exposing Privacy Risks in Smartwatches through Electromagnetic Signals\first}
+    \pub{MILCOM'25}{VibLeak: Towards Practical Covert Data Leakage via Phone Vibrations}
+    \pub{Under review}{NDSS'27 (2 papers), NAACL'27}
+    }
+  \end{itemize}
+
+%-----------SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, SQL} \\
+     \textbf{ML / LLMs}{: PyTorch, LLM activation probing, multi-agent LLM systems} \\
+     \textbf{Security}{: eBPF, runtime fuzzing, MCP/JSON-RPC, provenance-based intrusion detection, log anomaly detection} \\
+     \textbf{Service}{: Reviewer for ICLR, IEEE TMC, ACM CCS (Poster), SECRYPT, IEEE IPCCC, SVCC}
+    }}
+ \end{itemize}
+
+\end{document}
