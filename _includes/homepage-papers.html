@@ -7,10 +7,10 @@
       {% endif %}
     </div>
     <div class="paper-list__details">
+      <p class="paper-list__venue">{{ paper.venue | escape }}</p>
       <h3 class="paper-list__title" id="paper-{{ paper.id }}">{{ paper.title | escape }}</h3>
       <p class="paper-list__authors">{{ paper.authors }}</p>
       <p class="paper-list__links">
-        <span class="paper-list__venue">{{ paper.venue | escape }}</span>
         {% if paper.paper_url contains '://' %}
         <a href="{{ paper.paper_url }}">Paper</a>
         {% else %}

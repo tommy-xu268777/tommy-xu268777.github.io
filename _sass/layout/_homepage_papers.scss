@@ -88,9 +88,21 @@
   }
 }
 
-.paper-list__venue {
-  margin-right: 0.25em;
-  font-weight: 600;
+.page__content .paper-list__venue {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0 0 0.45em;
+  padding: 0.2em 0.65em;
+  border: 1px solid var(--soft-line-color);
+  border-color: color-mix(in srgb, var(--global-link-color) 22%, var(--global-bg-color));
+  border-radius: 4px;
+  background: var(--global-footer-bg-color);
+  background: color-mix(in srgb, var(--global-link-color) 10%, var(--global-bg-color));
+  color: var(--global-link-color-hover);
+  font-size: 0.85em;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.015em;
 }
 
 .page__content .paper-list__metadata {
