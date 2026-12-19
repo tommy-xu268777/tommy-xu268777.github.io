@@ -9,7 +9,7 @@
 .page__content .paper-list__item {
   display: grid;
   grid-template-columns: minmax(0, 190px) minmax(0, 1fr);
-  align-items: start;
+  align-items: center;
   gap: 1.5em;
   margin: 0;
   padding: 1.1em 1.25em;
@@ -91,33 +91,34 @@
   }
 }
 
-.page__content .paper-list__venue-heading {
+.page__content .paper-list__venue {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 0.35em 0.5em;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  width: 100%;
+  height: 1.5em;
   max-width: 100%;
   margin: 0;
-}
-
-.page__content .paper-list__venue {
-  display: inline-block;
-  max-width: 100%;
-  padding: 0.2em 0.65em;
-  border: 1px solid var(--global-link-color);
-  border-radius: 4px;
-  color: var(--global-link-color-hover);
+  padding: 0 0.65em;
+  border: 1px solid #b38ad8;
+  border-radius: 3px;
+  background: #e9d5ff;
+  color: #1e293b;
+  font-family: "Trebuchet MS", $global-font-family;
   font-size: 0.85em;
+  font-style: italic;
   font-weight: 700;
-  line-height: 1.4;
+  line-height: 1.15;
   letter-spacing: 0.015em;
+  text-align: center;
 }
 
-.paper-list__venue-note {
-  color: var(--muted-text-color);
-  font-size: 0.75em;
-  line-height: 1.4;
+html[data-theme="dark"] .page__content .paper-list__venue {
+  border-color: #a884c4;
+  background: #3f2b50;
+  color: #f3e8ff;
 }
 
 .page__content .paper-list__metadata {
@@ -134,5 +135,9 @@
     width: 100%;
     max-width: 280px;
     margin: 0 auto;
+
+    img {
+      max-height: none;
+    }
   }
 }
