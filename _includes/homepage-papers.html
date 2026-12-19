@@ -1,13 +1,16 @@
 <div class="paper-list" role="list">
   {% for paper in site.data.homepage_papers %}
   <article class="paper-list__item" role="listitem" aria-labelledby="paper-{{ paper.id }}">
-    <div class="paper-list__thumbnail{% if paper.image == nil or paper.image == '' %} paper-list__thumbnail--empty{% endif %}">
+    <div class="paper-list__thumbnail">
+      <p class="paper-list__venue-heading">
+        <span class="paper-list__venue" title="{{ paper.venue | escape }}">{{ paper.venue_short | default: paper.venue | escape }}</span>
+        {% if paper.venue_note %}<span class="paper-list__venue-note">{{ paper.venue_note | escape }}</span>{% endif %}
+      </p>
       {% if paper.image and paper.image != '' %}
       <img src="{{ paper.image | relative_url }}" alt="{{ paper.image_alt | escape }}" width="{{ paper.image_width }}" height="{{ paper.image_height }}" loading="lazy" decoding="async">
       {% endif %}
     </div>
     <div class="paper-list__details">
-      <p class="paper-list__venue">{{ paper.venue | escape }}</p>
       <h3 class="paper-list__title" id="paper-{{ paper.id }}">{{ paper.title | escape }}</h3>
       <p class="paper-list__authors">{{ paper.authors }}</p>
       <p class="paper-list__links">
